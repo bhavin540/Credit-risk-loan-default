@@ -1,0 +1,8 @@
+purpose,loans,default_rate,avg_rate
+car,3559,0.148,10.731
+credit_card,10997,0.155,10.783
+debt_consolidation,21060,0.153,10.755
+home_improvement,4928,0.15,10.74
+medical,2981,0.153,10.809
+other,3469,0.145,10.838
+small_business,3006,0.236,10.735

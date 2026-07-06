@@ -1,0 +1,5 @@
+employment_length_years,loans,default_rate
+0-2y,5800,0.196
+3-5y,5818,0.19
+6-10y,9514,0.17
+10y+,28868,0.138
